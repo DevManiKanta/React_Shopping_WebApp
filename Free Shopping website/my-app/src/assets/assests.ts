@@ -1,0 +1,26 @@
+ export const myBanner = require('../assets/ponchoBanner.webp');
+ export const KurthisBanner = require('../assets/kurtis_banner.webp');
+ export const SalwarBanner = require('../assets/Salwars mainBanner.webp');
+ export const PalazzosBanner = require('../assets/PalazosMainBanner.webp');
+ export const TopsBanner = require('../assets/TopsBanner.webp');
+ export const DressesBanner = require('../assets/DressBanner.webp');
+ export const KaftansBanner = require('../assets/KaftansBanner.webp');
+ export const BestSellerBanner = require('../assets/BestSell.webp');
+export const  Hoodie = require('../assets/MarineBlueImage.webp');
+export const  Star=require('../assets/star.jpg');
+export const Customer1 = require('../assets/customer1.webp');
+export const Customer2 =require('../assets/Customet2.jpg');
+export const  BlogImg = require('../assets/BlogImg.webp');
+export const  Logo = require("../assets/logo.webp");
+export const Icon1 = require('../assets/Icon1.png');
+export const Icon2 = require('../assets/icon2.png');
+export const  Icon3 = require('../assets/icon3.png');
+export const GoogleImage =require( '../assets/MF.png');
+export const largeHoodie1 = require('../assets/Maroon-Poncho-HoodieLarge.webp')
+export const largeHoodie2 = require('../assets/lgMaroon-Poncho-Hoodie-4.webp')
+export const largeHoodie3 = require('../assets/lgMaroon-Poncho-Hoodie-3.webp')
+export const  pressMentionImage = require('../assets/PressMentionsLarge.webp')
+export const FaqsImage = require('../assets/lgFaq.webp')
+export const customerRatings = require('../assets/LrgeCustomer Rating.webp')
+export const sizechart = require('../assets/SizeChart.webp');
+
